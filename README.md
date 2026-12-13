@@ -10,7 +10,42 @@
 
 ## About GPS Pro
 
-GPS Pro is a free Android GPS toolbox: your position in every format including OS grid references, compass, speedometer, satellites, offline maps with contours, track recording, altimeter, GPS alarm, geofences, route optimiser, Met Office weather warnings, UK air quality, sun and moon, and an emergency screen. No adverts, no account, and every online extra off until you switch it on.
+GPS Pro has your position in seven formats including OS grid references, a compass, speedometer, satellites, maps with contours you can download, a track recorder, altimeter, GPS alarm, geofences, a route optimiser, Met Office warnings, UK air quality and an emergency screen. Online extras stay off until you switch them on.
+
+### Where you are
+
+- **Seven formats:** Decimal degrees, degrees and minutes, degrees minutes and seconds, OS grid reference, UTM, MGRS and Plus Code, each one tap to copy or share.
+- **Compass:** True or magnetic north, heading lock, and a target bearing to any saved place or point on the map.
+- **Satellites and GPS time:** A sky plot with every satellite system, signal strength, and satellite time against your phone's clock.
+- **Coordinate converter:** Type or paste a position in any format and get all the others.
+
+### Maps
+
+- **Street and Topo:** Clear maps from OpenStreetMap, with hill shading and contour lines worked out on the phone.
+- **Offline areas:** Download a county, a national park or your own box at the detail you choose, with the size shown before you start.
+- **Map Tools:** Distance along a line, area in hectares and acres, bearing, radius and a height profile.
+- **Saved places:** Places with notes, categories and photos, shown on the map and sent to the compass. GPX in and out.
+
+### On the move
+
+- **Track recorder:** Walk, run, ride or drive, with auto-pause, splits, height and speed charts, and GPX and KML export. A crash or restart loses nothing.
+- **Speedometer:** Three dials, a head-up display, a trip computer and a speed alert.
+- **Altimeter and steps:** Height from GPS, the barometer and terrain blended together, and a daily step count with a goal.
+- **GPS alarm and geofences:** An alarm that wakes you as you near your stop, and alerts when you enter or leave an area, shared by link or QR code.
+
+### Plan and stay safe
+
+- **Route Optimiser:** Up to 60 stops put in the shortest order, as a round trip or one way, as the crow flies or by road.
+- **Weather and air:** Now, 24 hours and seven days, Met Office warnings for your area, and the UK air quality index with pollen.
+- **Sun and Moon:** Sunrise and sunset, first and last light, golden and blue hours, moon phase, moonrise and moonset for any day.
+- **Emergency and torch:** Your position in big print for 999, calls and texts through your own apps, SOS torch, Morse and a mountain distress whistle.
+
+### Your way
+
+- **Night mode:** A red night theme with sliders for red, brightness and dimming, to keep your night vision.
+- **Backup and restore:** Places, photos, tracks, geofences and settings in one file you keep, sealed with AES-256 if you set a password.
+- **Widgets and notification:** A position widget, a shortcuts widget, and optional GPS status in the notification bar.
+- **Units:** Miles, kilometres or nautical miles, feet or metres, mph, km/h or knots, Celsius or Fahrenheit, 12 or 24-hour time.
 
 ## Download the GPS Pro APK
 
